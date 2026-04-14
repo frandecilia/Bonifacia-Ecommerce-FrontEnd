@@ -1,0 +1,407 @@
+/* --- PREMIUM ESTILOS BONIFACIA --- */
+:root {
+    --primary-color: #8C7862;
+    /* Terra / Tierra cálida */
+    --primary-hover: #6D5C4A;
+    --secondary-color: #DBCDBA;
+    /* Beige suave */
+    --accent-color: #C0A182;
+    /* Bronce/Oro mate */
+    --bg-cream: #FCFAF8;
+    /* Blanco roto / Crema ultra suave */
+    --text-dark: #2C2825;
+    /* Casi negro con tono marroncito */
+    --text-muted: #7E746A;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-cream);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+.brand-title {
+    font-family: 'Playfair Display', serif;
+}
+
+/* --- TOP BANNER --- */
+.header-top {
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+}
+
+/* --- NAV BAR --- */
+.navbar {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.brand-title {
+    font-size: 2.3rem;
+    color: var(--text-dark) !important;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.brand-subtitle {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-top: -5px;
+}
+
+.nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 500;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    padding: 0.5rem 1rem !important;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 1px;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 70%;
+}
+
+.header-icons {
+    font-size: 1.25rem;
+}
+
+.header-icons a {
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s;
+    display: inline-flex;
+    align-items: center;
+    position: relative;
+}
+
+.header-icons a:hover {
+    opacity: 0.7;
+    transform: translateY(-2px);
+}
+
+.cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 0.65rem;
+    padding: 2px 5px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+}
+
+/* --- HERO SECTION --- */
+.hero-wrapper {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+    min-height: 500px;
+    max-height: 900px;
+    overflow: hidden;
+    background-color: var(--text-dark);
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.8;
+    transition: transform 12s ease;
+}
+
+.hero-wrapper:hover .hero-img {
+    transform: scale(1.04);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.2) 60%, rgba(0, 0, 0, 0) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin-top: auto;
+    margin-bottom: 5rem;
+}
+
+.hero-content h2 {
+    color: #fff;
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    margin-bottom: 2rem;
+    line-height: 1.25;
+}
+
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 2.2rem;
+    }
+}
+
+.btn-premium {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 0.9rem 2.8rem;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    border-radius: 0;
+}
+
+.btn-premium:hover {
+    background-color: #fff;
+    color: var(--text-dark);
+}
+
+/* --- CATEGORIAS --- */
+.category-section {
+    padding: 6rem 0;
+    background-color: var(--bg-cream);
+}
+
+.category-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 2.5rem 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 0, 0.02);
+    height: 100%;
+}
+
+.category-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+    border-color: var(--secondary-color);
+}
+
+.icon-wrapper {
+    font-size: 3.5rem;
+    margin-bottom: 1.2rem;
+    display: inline-block;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.category-card:hover .icon-wrapper {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.icon-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+/* --- FOOTER --- */
+.footer-section {
+    background-color: var(--text-dark);
+    color: var(--secondary-color);
+}
+
+.footer-section h5 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+}
+
+.footer-section ul li {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+
+.footer-section ul li:hover {
+    color: #fff;
+}
+
+.footer-social a {
+    font-size: 1.1rem;
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    margin: 0 8px;
+    color: #fff;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: var(--text-dark);
+    transform: translateY(-4px);
+}
+
+.copyright-text {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* --- PRODUCT GRID --- */
+.product-card {
+    background-color: #fff;
+    border: none;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+}
+
+.product-img-wrapper {
+    position: relative;
+    border-radius: 8px;
+    background-color: #f8f8f8;
+}
+
+.product-img-wrapper img {
+    transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.product-action-overlay {
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    right: 0;
+    padding: 1rem;
+    background: linear-gradient(to top, rgba(255,255,255,1), rgba(255,255,255,0));
+    transition: bottom 0.3s ease;
+    opacity: 0;
+}
+
+.product-card:hover .product-action-overlay {
+    bottom: 0;
+    opacity: 1;
+}
+
+.product-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: 2;
+    border-radius: 20px;
+}
+
+/* --- PDP ASYMMETRIC & GLASSMORPHISM --- */
+.pdp-container {
+    position: relative;
+    min-height: calc(100vh - 150px);
+    overflow: hidden;
+}
+
+.pdp-bg-blur {
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    right: -50px;
+    bottom: -50px;
+    background-size: cover;
+    background-position: center;
+    filter: blur(40px) saturate(1.2);
+    opacity: 0.25;
+    z-index: 0;
+}
+
+.pdp-asymmetric-row {
+    align-items: center;
+    margin-top: 2rem;
+}
+
+@media (min-width: 992px) {
+    .pdp-details-col {
+        margin-top: 5rem; /* Asimetría vertical en Desktop */
+    }
+}
+
+.pdp-image-showcase img {
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    transition: all 0.5s ease;
+}
+
+.pdp-image-showcase img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7) !important;
+    backdrop-filter: blur(15px) saturate(120%);
+    -webkit-backdrop-filter: blur(15px) saturate(120%);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(5px);
+    transition: all 0.3s;
+}
+
+.btn-glass:hover {
+    background: var(--text-dark);
+    color: white;
+}
